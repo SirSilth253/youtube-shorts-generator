@@ -27,3 +27,38 @@ Automate viral growth with this AI Studio! Features: Trend Agent to find hits, S
 *   **AI Models:** Google Gemini, OpenAI GPT-4
 *   **Engine:** Python, MoviePy, Edge-TTS, Selenium, YT-DLP
 *   **API Integration:** YouTube Data API v3, Pexels API
+
+## 🧑‍💻 Developer Setup
+If you want to improve this project or run it from source:
+
+1.  **Clone the repo**:
+    ```bash
+    git clone https://github.com/SirSilth253/youtube-shorts-generator.git
+    cd youtube-shorts-generator
+    ```
+2.  **Create a Virtual Environment**:
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # On Windows: venv\Scripts\activate
+    ```
+3.  **Install Dependencies**:
+    ```bash
+    pip install -r requirements.txt
+    ```
+4.  **Install FFmpeg**:
+    This project requires FFmpeg installed on your system path for video rendering.
+5.  **Run the App**:
+    ```bash
+    streamlit run src/app.py
+    ```
+
+## 🤝 Contributing
+Contributions are welcome! If you have ideas for better editing algorithms, new AI models, or UI improvements:
+1. Fork the Project.
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`).
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`).
+4. Push to the Branch (`git push origin feature/AmazingFeature`).
+5. Open a Pull Request.
+
+## 📄 License
+Distributed under the MIT License. See `LICENSE` for more information.
